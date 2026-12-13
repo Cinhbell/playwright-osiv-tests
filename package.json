@@ -1,0 +1,14 @@
+{
+  "name": "playwright-osiv-tests",
+  "version": "1.0.0",
+  "description": "UI tests for OSIV",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
